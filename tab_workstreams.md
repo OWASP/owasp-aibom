@@ -14,7 +14,7 @@ order: 8
 
 ## 📖 Overview
 
-The OWASP AIBOM project is organized into **10 strategic workstreams**, each focused on a critical aspect of AI transparency and security. These workstreams enable focused collaboration, expertise sharing, and measurable progress toward our mission.
+The OWASP AIBOM project is organized into **10 strategic workstreams** (latest details at [owaspaibom.org/workstreams](https://owaspaibom.org/workstreams/)), each focused on a critical aspect of AI transparency and security. These workstreams enable focused collaboration, expertise sharing, and measurable progress toward our mission.
 
 **Get involved!** Join a workstream that matches your interests and expertise.
 
@@ -22,7 +22,7 @@ The OWASP AIBOM project is organized into **10 strategic workstreams**, each foc
 
 ## 🎯 Active Workstreams
 
-### 1️⃣ **Pre-requisites**
+### 1️⃣ **Requirements**
 **Defining the Foundation**
 
 Establishing the baseline requirements and dependencies needed for successful AIBOM implementation.
@@ -34,14 +34,14 @@ Establishing the baseline requirements and dependencies needed for successful AI
 - Environmental and platform dependencies
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-prerequisites](https://owasp.slack.com)
+**Join:** `#project-aibom-requirements` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
 ### 2️⃣ **Foundational Best Practices / Operational Guide**
 **Building the Playbook**
 
-Creating comprehensive operational guidelines and best practices for AIBOM adoption and implementation.
+Creating operational guidelines and best practices for AIBOM adoption and implementation.
 
 **Focus Areas:**
 - Step-by-step implementation guides
@@ -50,43 +50,26 @@ Creating comprehensive operational guidelines and best practices for AIBOM adopt
 - Common pitfalls and solutions
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-best-practices](https://owasp.slack.com)
+**Join:** `#project-aibom-best-practices` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 3️⃣ **Formats**
-**Standardizing the Structure**
+### 3️⃣ **Threat Intel**
+**Strengthening AI Security**
 
-Developing and maintaining standard formats for AI Bill of Materials documentation.
+Building threat intelligence on AI systems, their vulnerabilities and attack patterns.
 
 **Focus Areas:**
-- AIBOM schema design and evolution
-- Format specifications (JSON, XML, YAML)
-- Versioning and compatibility
-- Interoperability standards
+- AI-specific threat modeling and attack patterns
+- Vulnerability tracking and disclosure coordination
+- Threat intelligence sharing and collaboration
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-formats](https://owasp.slack.com)
+**Join:** `#project-aibom-threatintel` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 4️⃣ **Tools**
-**Building the Ecosystem**
-
-Creating and maintaining tools to generate, validate, and analyze AIBOMs.
-
-**Focus Areas:**
-- AIBOM generation tools
-- Validation and verification utilities
-- Analysis and visualization platforms
-- Integration with existing DevOps/MLOps tools
-
-**Current Status:** 🟢 Active  
-**Join:** [#project-aibom-tools](https://owasp.slack.com)
-
----
-
-### 5️⃣ **Sponsorship**
+### 4️⃣ **Sponsorship**
 **Sustaining the Mission**
 
 Developing partnerships and securing resources to support project growth and sustainability.
@@ -98,11 +81,11 @@ Developing partnerships and securing resources to support project growth and sus
 - Value proposition articulation
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-sponsorship](https://owasp.slack.com)
+**Join:** `#project-aibom-sponsorship` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 6️⃣ **Integrity/Quality**
+### 5️⃣ **Integrity/Quality**
 **Ensuring Excellence**
 
 Establishing quality standards and integrity measures for AIBOM data and processes.
@@ -114,11 +97,11 @@ Establishing quality standards and integrity measures for AIBOM data and process
 - Audit and compliance procedures
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-integrity](https://owasp.slack.com)
+**Join:** `#project-aibom-integrity` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 7️⃣ **Policy**
+### 6️⃣ **Policy**
 **Shaping Governance**
 
 Engaging with regulatory bodies and developing policy recommendations for AIBOM adoption.
@@ -130,14 +113,14 @@ Engaging with regulatory bodies and developing policy recommendations for AIBOM 
 - Industry standards alignment
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-policy](https://owasp.slack.com)
+**Join:** `#project-aibom-policy` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 8️⃣ **Content**
+### 7️⃣ **Content**
 **Creating Knowledge**
 
-Producing educational materials, documentation, and resources for the AIBOM community.
+Producing educational materials, documentation and resources for the AIBOM community.
 
 **Focus Areas:**
 - Documentation and guides
@@ -146,14 +129,14 @@ Producing educational materials, documentation, and resources for the AIBOM comm
 - Blog posts and articles
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-content](https://owasp.slack.com)
+**Join:** `#project-aibom-content` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 9️⃣ **Alliances (Collaboration)**
+### 8️⃣ **Alliances (Collaboration)**
 **Building Partnerships**
 
-Establishing and nurturing strategic partnerships with other organizations, projects, and communities.
+Establishing and nurturing strategic partnerships with other organizations, projects and communities.
 
 **Focus Areas:**
 - Cross-project collaboration
@@ -162,14 +145,14 @@ Establishing and nurturing strategic partnerships with other organizations, proj
 - Standards body engagement
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-alliances](https://owasp.slack.com)
+**Join:** `#project-aibom-alliances` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
-### 🔟 **Engagement (Promotion)**
+### 9️⃣ **Engagement (Promotion)**
 **Amplifying Impact**
 
-Promoting AIBOM adoption through marketing, outreach, and community engagement activities.
+Promoting AIBOM adoption through marketing, outreach and community engagement.
 
 **Focus Areas:**
 - Marketing and communications
@@ -178,7 +161,23 @@ Promoting AIBOM adoption through marketing, outreach, and community engagement a
 - Community growth initiatives
 
 **Current Status:** 🟢 Active  
-**Join:** [#project-aibom-engagement](https://owasp.slack.com)
+**Join:** `#project-aibom-engagement` on [OWASP Slack](https://owasp.slack.com)
+
+---
+
+### 🔟 **AgBOM (Securing Agentic AI)**
+**Building AI Autonomous Systems**
+
+Extending AIBOM to autonomous AI agents: the models, tools, permissions and actions that agents chain together.
+
+**Focus Areas:**
+- Agent composition and tool/permission inventory
+- Action and decision traceability across agent chains
+- Authorization boundaries and scope of autonomy
+- Risk assessment for multi-agent and delegated workflows
+
+**Current Status:** 🟢 Active  
+**Join:** `#project-aibom-agbom` on [OWASP Slack](https://owasp.slack.com)
 
 ---
 
@@ -193,7 +192,7 @@ Connect with the community on OWASP Slack in the `#project-aibom-community` chan
 Share your background, interests, and which workstream(s) you'd like to join.
 
 ### **Step 3: Attend Meetings**
-Each workstream has regular meetings. Check the schedule in Slack or on our [Events](/tab_events) page.
+Each workstream has regular meetings. Check the schedule in Slack or on the [owaspaibom.org Events](https://owaspaibom.org/events/) page.
 
 ### **Step 4: Start Contributing**
 Jump into discussions, pick up tasks, and collaborate with your workstream team!
@@ -228,7 +227,7 @@ We track workstream progress through:
 
 ## 🎯 Workstream Goals & Milestones
 
-Stay tuned for detailed roadmaps and milestones for each workstream!
+Workstream deliverables follow the [project roadmap](tab_roadmap). Progress is reported in the community calls: see the [meeting minutes](https://owaspaibom.org/meeting-minutes/) and [recordings](https://owaspaibom.org/meeting-recordings/).
 
 > **Want to propose a new workstream?** Contact the project leadership team with your ideas.
 

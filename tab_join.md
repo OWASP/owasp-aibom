@@ -13,12 +13,12 @@ Get involved with the OWASP AIBOM project through the channels below. Each secti
 ### Project Home Page
 Your starting point for everything AIBOM: updates, mission, roadmap, and resources.
 
-- Visit: [OWASP AIBOM](https://owasp.org/www-project-aibom/)
+- Visit: [owaspaibom.org](https://owaspaibom.org/)
 
 ### GitHub
 Collaborate on content and site updates. Propose edits, open issues, and track progress.
 
-- Repository: [OWASP/www-project-aibom](https://github.com/OWASP/www-project-aibom/tree/main)
+- Repository: [OWASP/owasp-aibom](https://github.com/OWASP/owasp-aibom)
 
 #### Quick start checklist
 - Fork the repository to your GitHub account
@@ -32,7 +32,7 @@ Collaborate on content and site updates. Propose edits, open issues, and track p
 Join our community chat for announcements, Q&A, and working sessions. After joining the OWASP Slack, search for `#project-aibom-community`.
 
 - Workspace invite: [OWASP Slack Invite Link](https://owasp.slack.com/join/shared_invite/zt-3f5o62ulw-JBfsuvEjAQECsdk_DRuF8w#/shared-invite/email)<br>
-- Note: You need to be an [OWASP Member](https://owasp.org/members/) and signed into the OWASP Slack Workspace to join the channel.
+- Note: You need to be an [OWASP Member](https://owasp.glueup.com/organization/6727/memberships) and signed into the OWASP Slack Workspace to join the channel.
 
 #### Engage checklist
 - Introduce yourself and share your interests in `#project-aibom-community`

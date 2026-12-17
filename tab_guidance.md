@@ -8,21 +8,25 @@ order: 2
 
 ## Guidance
 
-This section will host practical guidance for creating, maintaining, and operationalizing an AI Bill of Materials (AIBOM).
+Practical guidance for creating, maintaining and operationalizing an AI Bill of Materials (AIBOM).
 
-# Workstreams
+### Start Here: OWASP AIBOM Foundations Guide v1.0
 
-## Prerequisites
-The Prerequisites workstream team is assessing existing AI Bill of Materials (AI BOM) standards, particularly SBOM formats like CycloneDX 1.6 and SPDX 3.0, to determine how well they address AI-system requirements and where extensions may be needed. Over the past week, the team conducted a gap analysis of these standards and deepened its understanding of AI data lifecycle management, including model and data tracking. In the coming week, they plan to identify whether current specifications should be enhanced to represent AI assets such as dataset versioning, fine-tuning parameters, and key gap domains across architecture (model), data (provenance/integrity), and risk/governance.
+New to AIBOM? Start with the **OWASP AIBOM Foundations Guide** (v1.0, September 2026), an open-source, community-developed introduction to the AI Bill of Materials.
 
-## Foundational Best Practices
-The Foundational Best Practices workstream, is focused on creating a clear, actionable, and adoption-oriented foundation for AIBOM. Over the past week, the team completed the Table of Contents and mapped its alignment with other workstreams, finalized RACI-based roles and responsibilities, and defined the threat landscape and taxonomy. The upcoming week’s focus is on continuing development of the AIBOM Lifecycle by referencing established SBOM frameworks like CycloneDX. The roadmap aims for a version 0.1 release in November 2025, with progress currently on track for the end-of-month milestone.
+- [English](https://owaspaibom.org/wp-content/uploads/2026/09/OWASP-AIBOM-Foundations-v1-0En-1.pdf)
+- [Spanish (Español)](https://owaspaibom.org/wp-content/uploads/2026/09/OWASP_AIBOM_Fundamentos_v1_0_ES.pdf)
+- [German (Deutsch)](https://owaspaibom.org/wp-content/uploads/2026/09/OWASP-AIBOM-Foundations-v1-0DE.pdf)
+- [Farsi (فارسی)](https://owaspaibom.org/wp-content/uploads/2026/09/OWASP-AIBOM-Foundations-v1-0-FA-1.pdf)
 
+See the [Releases tab](tab_releases) for release details.
 
+### More Resources
 
+- Whitepapers: [owaspaibom.org/whitepapers](https://owaspaibom.org/whitepapers/)
+- Blogs on AI supply chain risk, tooling and regulation: [owaspaibom.org/blogs](https://owaspaibom.org/blogs/)
+- Meeting recordings and expert sessions: [owaspaibom.org/meeting-recordings](https://owaspaibom.org/meeting-recordings/)
 
+### Standards Alignment
 
-
-
-
-
+The project assesses existing BOM standards, including CycloneDX 1.6 and SPDX 3.0, for how well they represent AI assets such as models, datasets, fine-tuning parameters and provenance, and works with OWASP CycloneDX on the AIBOM format and attributes.
