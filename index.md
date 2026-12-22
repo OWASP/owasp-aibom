@@ -136,6 +136,7 @@ Details: [Workstreams tab](tab_workstreams) and [owaspaibom.org/workstreams](htt
 
 - Aruneesh Salhotra ([aruneesh.salhotra@owasp.org](mailto:aruneesh.salhotra@owasp.org)): Project Lead; Policy, Alliances and Sponsorship workstreams
 - Yuvaraj Govindarajulu ([yuvaraj.govindarajulu@owasp.org](mailto:yuvaraj.govindarajulu@owasp.org)): Project Co-Lead; Foundations workstream
+- Sapna Paul ([sapna.paul@owasp.org](mailto:sapna.paul@owasp.org)): Project Leader; Integrity workstream
 
 **Workstream Leads**
 
@@ -210,3 +211,4 @@ Interested in sponsoring?
 
 - **Aruneesh Salhotra**, Project Lead: [aruneesh.salhotra@owasp.org](mailto:aruneesh.salhotra@owasp.org)
 - **Yuvaraj Govindarajulu**, Project Co-Lead: [yuvaraj.govindarajulu@owasp.org](mailto:yuvaraj.govindarajulu@owasp.org)
+- **Sapna Paul**, Project Leader: [sapna.paul@owasp.org](mailto:sapna.paul@owasp.org)
